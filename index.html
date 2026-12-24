@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sanjana Kalarickal — Software Engineer</title>
-  <meta name="description" content="Sanjana Kalarickal is a backend engineer at UC San Diego building low-latency APIs, real-time systems and LLM pipelines.">
+  <title>Sanjana Kalarickal — Retrieval &amp; LLM Systems</title>
+  <meta name="description" content="Sanjana Kalarickal is a UC San Diego engineer building retrieval, context and validation systems for LLMs.">
   <meta name="theme-color" content="#121012">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,8 +35,8 @@
       <div class="hero__inner">
         <h1 class="hero__name">Sanjana<br><em>Kalarickal</em></h1>
         <p class="hero__lede">
-          Backend engineer focused on speed — low-latency APIs, real-time systems,
-          and pipelines that return results in seconds, not minutes.
+          I build retrieval, context and validation systems for LLMs — the layer that
+          decides what a model sees, and the checks that catch it when it's wrong.
         </p>
         <div class="hero__actions">
           <a href="#projects" class="btn btn--pink" data-link>See my work</a>
@@ -48,8 +48,8 @@
       <aside class="hero__now" aria-label="Currently">
         <p class="eyebrow">Currently</p>
         <ul>
-          <li><span>Software Engineer Intern</span>Y STEM and Chess</li>
-          <li><span>Co-lead, AIDE</span>CSES Innovate</li>
+          <li><span>Backend Developer, AgentSpace</span>UCSD CSES &amp; CER Lab</li>
+          <li><span>Research Engineer, AIDE</span>CSES Innovate</li>
           <li><span>B.S. Computer Science</span>UC San Diego, Dec 2027</li>
         </ul>
         <p class="hero__open"><i></i>Open to software engineering roles · San Francisco or relocating · Will need visa sponsorship</p>
@@ -78,20 +78,8 @@
           <div class="about__body">
             <h2 class="about__name">Sanjana<br><em>Kalarickal</em></h2>
             <p class="about__lead">
-              I'm a backend engineer. I build services that stay fast and correct under real load —
-              and I measure both.
-            </p>
-            <p>
-              Most of my work lives between the database and the user: REST and WebSocket APIs in Node.js
-              and FastAPI, data models in Postgres and MongoDB, and the caching, concurrency and model-loading
-              decisions that decide whether a response takes 200 milliseconds or 20 seconds. I profile before
-              I optimize, parallelize anything that's independent, and keep expensive work off the hot path.
-            </p>
-            <p>
-              I care just as much about correctness at the edges: idempotent writes, safe retries,
-              duplicate-proof flows, and test suites that catch regressions before users do. Lately that
-              includes production LLM systems — retrieval, vector search and agent pipelines with real
-              guardrails around them.
+              I build the systems around an LLM: what it retrieves, what context it's given,
+              and how its answers get checked before anyone sees them.
             </p>
           </div>
         </div>
@@ -102,24 +90,28 @@
             <p class="panel__strong">University of California, San Diego</p>
             <p class="muted">B.S. Computer Science · Graduating December 2027</p>
             <ul class="chips">
-              <li>Advanced Software Engineering</li>
               <li>Software Engineering with GenAI</li>
-              <li>Database Principles</li>
-              <li>Algorithms</li>
               <li>Statistical NLP</li>
               <li>Recommender Systems &amp; Web Mining</li>
+              <li>Database Principles</li>
+              <li>Advanced Software Engineering</li>
+              <li>Algorithms</li>
             </ul>
+          </div>
+          <div class="panel">
+            <p class="panel__strong">Certifications &amp; outside coursework</p>
+            <p class="muted">AWS Certified Solutions Architect – Associate · MIT 6.S191 (Introduction to Deep Learning)</p>
           </div>
         </div>
 
         <h3 class="sub">Skills</h3>
         <div class="skills">
-          <div class="skill"><h4>Languages</h4><p>Java, Python, TypeScript, JavaScript, SQL</p></div>
-          <div class="skill"><h4>Frontend</h4><p>React, Tailwind CSS, Electron</p></div>
-          <div class="skill"><h4>Backend</h4><p>Node.js, Express, FastAPI, REST APIs, PostgreSQL, Supabase, MongoDB, SQLite</p></div>
-          <div class="skill"><h4>Cloud &amp; Tools</h4><p>AWS, Vercel, Docker, CI/CD, Git</p></div>
-          <div class="skill"><h4>Testing</h4><p>pytest, Vitest, JUnit, Agile / Scrum</p></div>
-          <div class="skill"><h4>AI &amp; Data</h4><p>PyTorch, Hugging Face, LangGraph, NLP, vector databases, search &amp; retrieval (FAISS)</p></div>
+          <div class="skill"><h4>Retrieval &amp; RAG</h4><p>Hybrid retrieval (dense + BM25, reciprocal rank fusion), graph RAG, sentence-transformers, FAISS, LangChain, LangGraph</p></div>
+          <div class="skill"><h4>LLM Reliability</h4><p>Output validation, LLM evaluation &amp; benchmarking, LLM-as-judge / critic loops, citation grounding</p></div>
+          <div class="skill"><h4>Code Context</h4><p>tree-sitter, Go type checker, static-analysis dependency graphs</p></div>
+          <div class="skill"><h4>Languages</h4><p>Python, Go, C, C++, TypeScript, Java, SQL</p></div>
+          <div class="skill"><h4>Backend &amp; Data</h4><p>Neo4j, Cypher, FastAPI, Node.js, Express, REST, PostgreSQL, MongoDB, SQLite</p></div>
+          <div class="skill"><h4>Cloud &amp; Testing</h4><p>AWS, Docker, Git, CI/CD, pytest, Vitest, React</p></div>
         </div>
 
         <h3 class="sub">Leadership</h3>
@@ -130,7 +122,7 @@
           </li>
           <li>
             <h4>Team Lead, CSE 110</h4>
-            <p>Ran an 11-person team through five sprints, designed the Git workflow and project structure, and approved 40+ pull requests. Won <strong>Best Agile Workflow</strong> out of 50 teams.</p>
+            <p>Ran an 11-person team through five sprints, designed the Git workflow, CI/CD pipeline and system architecture, and was final approver on 40+ pull requests. Won <strong>Best Agile Workflow</strong> out of 50 teams.</p>
           </li>
           <li>
             <h4>Founder &amp; President, Girls Who Code</h4>
@@ -149,21 +141,21 @@
           <li class="xp">
             <header class="xp__head">
               <div>
-                <h3 class="xp__org">Y STEM and Chess</h3>
-                <p class="xp__role">Software Engineer Intern</p>
+                <h3 class="xp__org">AgentSpace · UCSD CSES &amp; CER Lab</h3>
+                <p class="xp__role">Backend Developer</p>
               </div>
-              <span class="xp__date">Jun 2026 — Now</span>
+              <span class="xp__date">Sep 2026 — Now</span>
             </header>
-            <p class="tags"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Socket.io</span><span>Agora</span></p>
+            <p class="tags"><span>Python</span><span>Neo4j</span><span>Cypher</span><span>LangChain</span><span>sentence-transformers</span></p>
             <p class="xp__story">
-              Y STEM runs an online chess school for students. I built the real-time puzzle trainer on Socket.io: the server
-              pushes randomized puzzles to everyone in a lesson or competition, and an LLM tutor gets the live board state as
-              context. I also ported mentor–student video sessions from Angular to React on Agora (picture-in-picture,
-              screen share, per-student recordings) and split an 809-line signup component into six independently tested units.
+              AgentSpace is a RAG tutoring agent, advised by Audria Montalvo, PhD. I built its retrieval layer on Neo4j:
+              dense-vector and BM25 search run side by side and are fused with reciprocal rank fusion, then Cypher graph
+              traversal pulls in the neighboring context around each hit. I also designed the context-assembly step that
+              decides what actually goes into the LLM's prompt.
             </p>
             <ul class="stats">
-              <li><b>10% → 87%</b><span>signup test coverage</span></li>
-              <li><b>6</b><span>clean components from one 809-line file</span></li>
+              <li><b>0.89</b><span>recall@4 for the vector-only baseline (50 questions, 20 essays)</span></li>
+              <li><b>50 ms</b><span>per hybrid retrieval query</span></li>
             </ul>
             <button class="xp__more" type="button">Behind the commits <span aria-hidden="true">→</span></button>
           </li>
@@ -171,23 +163,48 @@
           <li class="xp">
             <header class="xp__head">
               <div>
-                <h3 class="xp__org">CSES Innovate</h3>
-                <p class="xp__role">Co-Team Lead &amp; Developer · AIDE</p>
+                <h3 class="xp__org">AIDE · CSES Innovate</h3>
+                <p class="xp__role">Research Engineer · Context Layer</p>
               </div>
               <span class="xp__date">Aug 2025 — Now</span>
             </header>
-            <p class="tags"><span>Python</span><span>FastAPI</span><span>TypeScript</span><span>Electron</span><span>Hugging Face</span></p>
+            <p class="tags"><span>Python</span><span>Go</span><span>tree-sitter</span><span>Hugging Face</span><span>FastAPI</span></p>
             <p class="xp__story">
-              AIDE lets students write code by speaking to VS Code. Audio runs through a speech → intent → code-generation
-              pipeline of three fine-tuned Hugging Face models, served locally behind FastAPI. Preloading the models and keeping
-              inference warm took end-to-end latency from minutes to seconds on CPU alone, with no GPU and no cloud API.
-              Transcripts are validated before anything executes, low-confidence requests are re-prompted, and unresolved ones
-              escalate to a chat-assistant fallback. We're now writing a paper on software architecture recovery.
+              Advised by Prof. Michael Coblenz, I lead the repository-level context work for a research paper in progress:
+              LLM-augmented graph reasoning over static-analysis dependency graphs, to trace system-level architectural bugs
+              in large codebases. I built the context-extraction pipeline on tree-sitter and the Go type checker. In AIDE's
+              earlier phase, a fully local voice-to-code system for VS Code, I routed spoken requests to five commands and
+              cut end-to-end latency from minutes to seconds on CPU alone.
             </p>
             <ul class="stats">
-              <li><b>3–5 min → 2–5 s</b><span>from speaking to seeing code</span></li>
-              <li><b>98.8%</b><span>accuracy on 500+ unseen requests</span></li>
-              <li><b>96%</b><span>success in a live demo for 200+ people</span></li>
+              <li><b>5,991</b><span>code entities extracted</span></li>
+              <li><b>160K+</b><span>dependency edges in the graph</span></li>
+              <li><b>98.8%</b><span>voice-command routing accuracy on 500+ held-out utterances</span></li>
+              <li><b>3–5 min → 2–5 s</b><span>voice-to-code latency, fully local</span></li>
+            </ul>
+            <button class="xp__more" type="button">Behind the commits <span aria-hidden="true">→</span></button>
+          </li>
+
+          <li class="xp">
+            <header class="xp__head">
+              <div>
+                <h3 class="xp__org">Y STEM and Chess</h3>
+                <p class="xp__role">Software Engineer Intern · LLM Reliability</p>
+              </div>
+              <span class="xp__date">Jun — Sep 2026</span>
+            </header>
+            <p class="tags"><span>Python</span><span>React</span><span>Express</span><span>Node.js</span><span>MongoDB</span></p>
+            <p class="xp__story">
+              Y STEM runs an online chess school. I built a context-grounded LLM chess tutor with a deterministic output
+              validator that checks every recommendation before a student sees it, and regenerates the reply when it fails.
+              I benchmarked it on 500 Lichess positions using real tutor replies plus injected errors. I also raised signup
+              test coverage from 10% to 87% by refactoring an 809-line component into six.
+            </p>
+            <ul class="stats">
+              <li><b>89%</b><span>of incorrect recommendations caught</span></li>
+              <li><b>100%</b><span>of illegal moves caught</span></li>
+              <li><b>95%</b><span>regeneration success</span></li>
+              <li><b>7.7%</b><span>false-positive rate</span></li>
             </ul>
             <button class="xp__more" type="button">Behind the commits <span aria-hidden="true">→</span></button>
           </li>
@@ -231,8 +248,8 @@
             <button class="card__btn" aria-haspopup="dialog">
               <span class="card__badge">Featured</span>
               <span class="card__name">LitSynth</span>
-              <span class="card__line">Turns one research question into a cited, fact-checked literature review.</span>
-              <span class="tags"><span>Python</span><span>LangGraph</span><span>LangChain</span><span>SQLite</span><span>Docker</span></span>
+              <span class="card__line">An agentic RAG system that turns one research question into a cited, fact-checked literature review.</span>
+              <span class="tags"><span>Python</span><span>LangGraph</span><span>LangChain</span><span>SQLite</span><span>Docker</span><span>AWS</span></span>
               <span class="card__arrow" aria-hidden="true">↗</span>
             </button>
             <div class="card__detail" hidden>
@@ -240,8 +257,9 @@
                 An autonomous research agent. It breaks a question into sub-queries, searches arXiv, Semantic Scholar, DBLP and
                 Crossref in parallel, extracts the claims each paper makes, and detects where sources contradict each other.
                 It's built as a checkpointed LangGraph state machine that fans out retrieval, extraction and contradiction checks
-                across workers, which cut a full synthesis from 6.5 minutes to about 70 seconds. A writer/critic loop retracts any
-                claim that fails a citation whitelist, and cost accounting stays thread-safe across parallel runs.
+                across workers, which cut a full synthesis from 6.5 minutes to about 70 seconds. Output is gated behind an
+                LLM-as-judge critic loop that retracts any claim failing a citation whitelist, and cost accounting stays
+                thread-safe across parallel runs.
               </p>
               <a href="https://github.com/sanjana1976/LitAgent_Phase2" target="_blank" rel="noopener">View on GitHub ↗</a>
             </div>
@@ -266,7 +284,7 @@
             </div>
           </article>
 
-          <article class="card" data-fav>
+          <article class="card">
             <button class="card__btn" aria-haspopup="dialog">
               <span class="card__name">Menu Buddy</span>
               <span class="card__line">Photograph a menu in any language and get every dish explained.</span>
@@ -302,7 +320,7 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-fav>
             <button class="card__btn" aria-haspopup="dialog">
               <span class="card__name">Smart Document Search</span>
               <span class="card__line">Two-stage retrieval that finds the right transcript for any question.</span>
@@ -363,8 +381,8 @@
         <p class="eyebrow">Contact</p>
         <h2 class="page__title">Get in touch</h2>
         <p class="contact__text">
-          I'm looking for software engineering roles starting summer 2027. If you're hiring or just want to talk shop,
-          my inbox is open.
+          I'm looking for software engineering roles starting summer 2027, especially in retrieval, LLM infrastructure
+          or backend systems. If you're hiring or just want to talk shop, my inbox is open.
         </p>
         <a href="mailto:skalarickal@ucsd.edu" class="contact__email">skalarickal@ucsd.edu</a>
         <ul class="contact__links">
